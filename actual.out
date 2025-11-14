@@ -1,0 +1,17 @@
+B+ Tree CLI (order=4). Type 'help' for commands.
+OK
+OK
+OK
+10 => hello
+NOTFOUND
+[3:cat] [10:hello] [42:world] 
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+OK
+[1:a] [2:b] [3:cat] [4:d] [5:e] [6:f] [7:g] [8:h] [9:i] [10:hello] [42:world] 
+Bye!
